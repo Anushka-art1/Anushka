@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop with AK</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f8f8f8;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        nav {
+            background-color: #444;
+            overflow: hidden;
+        }
+
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 12px 16px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background-color: #666;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .product {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+
+        .product h3 {
+            margin: 0 0 10px;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        Shop with AK
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Cart</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+        <div class="product">
+            <h3>Classic T-Shirt</h3>
+            <p>Comfortable cotton t-shirt available in various sizes.</p>
+            <p class="price">$19.99</p>
+        </div>
+
+        <div class="product">
+            <h3>Stylish Jeans</h3>
+            <p>Durable and fashionable jeans for everyday wear.</p>
+            <p class="price">$39.99</p>
+        </div>
+
+        <div class="product">
+            <h3>Running Shoes</h3>
+            <p>Lightweight running shoes perfect for workouts and daily use.</p>
+            <p class="price">$59.99</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        &copy; 2025 Shop with AK. All rights reserved.
+    </div>
+
+</body>
+</html>
